@@ -1,0 +1,8 @@
+*.os
+*.o
+.sconsign.dblite
+compile_commands.json
+demo/.godot/
+demo/addons/editable_mesh/bin/
+.vscode/
+.cache/

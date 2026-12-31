@@ -1,0 +1,19 @@
+[configuration]
+
+entry_symbol = "editable_mesh_library_init"
+compatibility_minimum = "4.7"
+reloadable = true
+
+[libraries]
+
+linux.editor.x86_64 = "res://addons/editable_mesh/bin/libeditable_mesh.linux.editor.x86_64.so"
+linux.debug.x86_64 = "res://addons/editable_mesh/bin/libeditable_mesh.linux.template_debug.x86_64.so"
+linux.release.x86_64 = "res://addons/editable_mesh/bin/libeditable_mesh.linux.template_release.x86_64.so"
+windows.editor.x86_64 = "res://addons/editable_mesh/bin/libeditable_mesh.windows.editor.x86_64.dll"
+windows.debug.x86_64 = "res://addons/editable_mesh/bin/libeditable_mesh.windows.template_debug.x86_64.dll"
+windows.release.x86_64 = "res://addons/editable_mesh/bin/libeditable_mesh.windows.template_release.x86_64.dll"
+
+[icons]
+
+EditableMesh = "res://addons/editable_mesh/icons/editable_mesh.svg"
+EditableMeshData = "res://addons/editable_mesh/icons/editable_mesh_data.svg"
